@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-color: #050505;
+  --color-accent-primary: #FF2E95;
+  --color-accent-secondary: #00D1FF;
+  --color-glass-bg: rgba(255, 255, 255, 0.03);
+  --color-glass-border: rgba(255, 255, 255, 0.1);
+  --color-text-main: #FFFFFF;
+  --color-text-muted: rgba(255, 255, 255, 0.5);
+}
+
+body {
+  background-color: var(--color-bg-color);
+  color: var(--color-text-main);
+}
+
+.mesh-bg {
+  background: 
+    radial-gradient(circle at 20% 20%, rgba(255, 46, 149, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 80%, rgba(0, 209, 255, 0.1) 0%, transparent 50%);
+}
+
+.text-gradient {
+  background: linear-gradient(to right, var(--color-accent-primary), var(--color-accent-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.glass-panel {
+  background: var(--color-glass-bg);
+  backdrop-filter: blur(20px);
+  border: 1px solid var(--color-glass-border);
+}
+
+.orb-shadow {
+  box-shadow: 
+    0 0 60px rgba(255, 46, 149, 0.6),
+    0 0 120px rgba(0, 209, 255, 0.3);
+}
+
+.orb-outer-bg {
+  border: 1px solid var(--color-glass-border);
+  background: radial-gradient(circle at center, rgba(255, 46, 149, 0.05) 0%, transparent 70%);
+}
+
+.mic-shadow {
+  box-shadow: 0 0 20px rgba(255, 46, 149, 0.4);
+}
